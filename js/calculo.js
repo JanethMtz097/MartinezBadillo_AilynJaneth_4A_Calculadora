@@ -2,7 +2,7 @@ function tokenizar(texto) {
 
     const tokens = [];
 
-    // RECONOCER NÚMEROS, FUNCIONES Y OPERADORES
+    // RECONOCER NUMEROS, FUNCIONES Y OPERADORES
     const patron = /\s+|(?:\d+\.?\d*|\.\d+)|[a-zA-Z]+|[+\-*/^()%!]/gy;
 
     let posicion = 0;
