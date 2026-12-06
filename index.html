@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Calc / Martinez / 13750 </title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="CALCULADORA_CIENTIFICA">
+
+        <h2 class="titulo">Calculadora Científica</h2>
+
+        <!-- PANTALLA -->
+        <div class="pantalla">
+            <div class="expresion" id="expresion">0</div>
+            <div class="resultado" id="resultado">0</div>
+        </div>
+
+        <button class="boton" id="c">C</button>
+        <button class="boton" id="ac">AC</button>
+        <button class="boton" id="borrar">⌫</button>
+        <button class="boton" data-valor="%">%</button>
+
+        <button class="boton cientifica" data-valor="sin">sin</button>
+        <button class="boton cientifica" data-valor="cos">cos</button>
+        <button class="boton cientifica" data-valor="tan">tan</button>
+        <button class="boton cientifica" data-valor="ln">ln</button>
+
+        <button class="boton cientifica" data-valor="log">log</button>
+        <button class="boton cientifica" data-valor="sqrt">√</button>
+        <button class="boton cientifica" data-valor="asin">asin</button>
+        <button class="boton cientifica" data-valor="acos">acos</button>
+
+        <button class="boton cientifica" data-valor="^2">x²</button>
+        <button class="boton cientifica" data-valor="^3">x³</button>
+        <button class="boton cientifica" data-valor="^3">xʸ</button>
+        <button class="boton cientifica" data-valor="!">n!</button>
+
+        <button class="boton" data-valor="(">(</button>
+        <button class="boton" data-valor=")">)</button>
+        <button class="boton" data-valor="*">*</button>
+        <button class="boton" data-valor="/">÷</button>
+
+        <button class="boton" data-valor="1">1</button>
+        <button class="boton" data-valor="2">2</button>
+        <button class="boton" data-valor="3">3</button>
+        <button class="boton" data-valor="-">-</button>
+
+        <button class="boton" data-valor="4">4</button>
+        <button class="boton" data-valor="5">5</button>
+        <button class="boton" data-valor="6">6</button>
+        <button class="boton" data-valor="+">+</button>
+
+        <button class="boton" data-valor="7">7</button>
+        <button class="boton" data-valor="8">8</button>
+        <button class="boton" data-valor="9">9</button>
+        <button class="boton igual" data-valor="=" id="igual">=</button>
+
+        <button class="boton" data-valor="0" id="cero">0</button>
+        <button class="boton" data-valor=".">.</button>
+
+        <div class="historial">
+            <h3>HISTORIAL</h3>
+            <ul id="historial"></ul>
+        </div>
+
+        <p class="autor"> Ailyn Janeth Martinez Badillo / 13750</p>
+
+    </div>
+
+    <script type="module" src="js/interfaz.js"></script>
+</body>
+</html>
